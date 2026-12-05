@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-05 23:00 | 2026-W49 | #9 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills op…</sub> | 16,649 | +2,963 | TypeScript | [shaunapencealaj64687/stitch-skills](https://github.com/shaunapencealaj64687/stitch-skills) |
 | 2026-12-03 12:10 | 2026-W49 | #4 [n8n-io/nod](https://github.com/n8n-io/nod)<br><sub>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on…</sub> | 6,311 | +2,709 | TypeScript | [shaunapencealaj64687/nod](https://github.com/shaunapencealaj64687/nod) |
 | 2026-12-01 15:20 | 2026-W49 | #9 [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)<br><sub>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</sub> | 22,313 | +947 | TypeScript | [shaunapencealaj64687/ag-ui](https://github.com/shaunapencealaj64687/ag-ui) |
 | 2026-11-30 11:00 | 2026-W49 | #2 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills op…</sub> | 14,382 | +2,387 | TypeScript | [shaunapencealaj64687/stitch-skills](https://github.com/shaunapencealaj64687/stitch-skills) |
