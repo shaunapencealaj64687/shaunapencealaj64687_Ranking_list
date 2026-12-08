@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 08:50 | 2026-W50 | #5 [p-e-w/heretic](https://github.com/p-e-w/heretic)<br><sub>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</sub> | 46,283 | +2,245 | Python | [shaunapencealaj64687/heretic](https://github.com/shaunapencealaj64687/heretic) |
 | 2026-12-07 17:00 | 2026-W50 | #3 [p-e-w/heretic](https://github.com/p-e-w/heretic)<br><sub>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</sub> | 46,151 | +2,057 | Python | [shaunapencealaj64687/heretic](https://github.com/shaunapencealaj64687/heretic) |
 | 2026-12-05 23:00 | 2026-W49 | #9 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills op…</sub> | 16,649 | +2,963 | TypeScript | [shaunapencealaj64687/stitch-skills](https://github.com/shaunapencealaj64687/stitch-skills) |
 | 2026-12-03 12:10 | 2026-W49 | #4 [n8n-io/nod](https://github.com/n8n-io/nod)<br><sub>Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on…</sub> | 6,311 | +2,709 | TypeScript | [shaunapencealaj64687/nod](https://github.com/shaunapencealaj64687/nod) |
