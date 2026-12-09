@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 18:10 | 2026-W50 | #10 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikT…</sub> | 82,592 | +3,692 | Python | [shaunapencealaj64687/last30days-skill](https://github.com/shaunapencealaj64687/last30days-skill) |
 | 2026-12-08 08:50 | 2026-W50 | #5 [p-e-w/heretic](https://github.com/p-e-w/heretic)<br><sub>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</sub> | 46,283 | +2,245 | Python | [shaunapencealaj64687/heretic](https://github.com/shaunapencealaj64687/heretic) |
 | 2026-12-07 17:00 | 2026-W50 | #3 [p-e-w/heretic](https://github.com/p-e-w/heretic)<br><sub>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</sub> | 46,151 | +2,057 | Python | [shaunapencealaj64687/heretic](https://github.com/shaunapencealaj64687/heretic) |
 | 2026-12-05 23:00 | 2026-W49 | #9 [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills op…</sub> | 16,649 | +2,963 | TypeScript | [shaunapencealaj64687/stitch-skills](https://github.com/shaunapencealaj64687/stitch-skills) |
