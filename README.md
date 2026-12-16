@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 14:20 | 2026-W51 | #10 [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br><sub>Hindsight: Agent Memory That Learns</sub> | 73,791 | +8,856 | Python | [shaunapencealaj64687/hindsight](https://github.com/shaunapencealaj64687/hindsight) |
 | 2026-12-14 10:30 | 2026-W51 | #3 [langbot-app/LangBot](https://github.com/langbot-app/LangBot)<br><sub>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack…</sub> | 24,465 | +4,981 | Python | [shaunapencealaj64687/LangBot](https://github.com/shaunapencealaj64687/LangBot) |
 | 2026-12-10 12:30 | 2026-W50 | #4 [jesdga95/basalt](https://github.com/jesdga95/basalt)<br><sub>Local inference engine optimized for NVIDIA Blackwell</sub> | 5,203 | +2,308 | C++ | [shaunapencealaj64687/basalt](https://github.com/shaunapencealaj64687/basalt) |
 | 2026-12-09 18:10 | 2026-W50 | #10 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikT…</sub> | 82,592 | +3,692 | Python | [shaunapencealaj64687/last30days-skill](https://github.com/shaunapencealaj64687/last30days-skill) |
