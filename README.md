@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 12:50 | 2026-W51 | #5 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a…</sub> | 21,857 | +5,835 | Rust | [shaunapencealaj64687/magnitude](https://github.com/shaunapencealaj64687/magnitude) |
 | 2026-12-16 14:20 | 2026-W51 | #10 [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br><sub>Hindsight: Agent Memory That Learns</sub> | 73,791 | +8,856 | Python | [shaunapencealaj64687/hindsight](https://github.com/shaunapencealaj64687/hindsight) |
 | 2026-12-14 10:30 | 2026-W51 | #3 [langbot-app/LangBot](https://github.com/langbot-app/LangBot)<br><sub>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack…</sub> | 24,465 | +4,981 | Python | [shaunapencealaj64687/LangBot](https://github.com/shaunapencealaj64687/LangBot) |
 | 2026-12-10 12:30 | 2026-W50 | #4 [jesdga95/basalt](https://github.com/jesdga95/basalt)<br><sub>Local inference engine optimized for NVIDIA Blackwell</sub> | 5,203 | +2,308 | C++ | [shaunapencealaj64687/basalt](https://github.com/shaunapencealaj64687/basalt) |
