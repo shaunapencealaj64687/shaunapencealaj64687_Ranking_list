@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 22:00 | 2026-W52 | #6 [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)<br><sub>A fast, native Microsoft Teams chat client.</sub> | 3,711 | +2,750 | Rust | [shaunapencealaj64687/rusty-teams](https://github.com/shaunapencealaj64687/rusty-teams) |
 | 2026-12-20 13:30 | 2026-W51 | #9 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | 274,642 | +3,944 | Python | [shaunapencealaj64687/hermes-agent](https://github.com/shaunapencealaj64687/hermes-agent) |
 | 2026-12-18 12:50 | 2026-W51 | #5 [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a…</sub> | 21,857 | +5,835 | Rust | [shaunapencealaj64687/magnitude](https://github.com/shaunapencealaj64687/magnitude) |
 | 2026-12-16 14:20 | 2026-W51 | #10 [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br><sub>Hindsight: Agent Memory That Learns</sub> | 73,791 | +8,856 | Python | [shaunapencealaj64687/hindsight](https://github.com/shaunapencealaj64687/hindsight) |
