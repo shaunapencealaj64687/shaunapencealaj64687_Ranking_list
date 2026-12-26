@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 19:20 | 2026-W52 | #5 [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alt…</sub> | 14,571 | +4,169 | Rust | [shaunapencealaj64687/anarlog](https://github.com/shaunapencealaj64687/anarlog) |
 | 2026-12-24 19:40 | 2026-W52 | #3 [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alt…</sub> | 13,905 | +3,416 | Rust | [shaunapencealaj64687/anarlog](https://github.com/shaunapencealaj64687/anarlog) |
 | 2026-12-22 22:00 | 2026-W52 | #6 [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)<br><sub>A fast, native Microsoft Teams chat client.</sub> | 3,711 | +2,750 | Rust | [shaunapencealaj64687/rusty-teams](https://github.com/shaunapencealaj64687/rusty-teams) |
 | 2026-12-20 13:30 | 2026-W51 | #9 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | 274,642 | +3,944 | Python | [shaunapencealaj64687/hermes-agent](https://github.com/shaunapencealaj64687/hermes-agent) |
