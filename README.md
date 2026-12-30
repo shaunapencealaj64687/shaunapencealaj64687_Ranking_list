@@ -9,6 +9,7 @@
 
 | 记录时间 | 周次 | 最火项目 | 总星 | 本周新增 | 语言 | 我的 fork |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 21:10 | 2026-W53 | #9 [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)<br><sub>real time face swap and one-click video deepfake with only a single image</sub> | 103,448 | +2,906 | Python | [shaunapencealaj64687/Deep-Live-Cam](https://github.com/shaunapencealaj64687/Deep-Live-Cam) |
 | 2026-12-29 11:10 | 2026-W53 | #4 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)<br><sub>Cinematic launch films and motion design from code, directed by your coding agent.</sub> | 15,272 | +6,968 | TypeScript | [shaunapencealaj64687/cinetic](https://github.com/shaunapencealaj64687/cinetic) |
 | 2026-12-27 16:10 | 2026-W52 | #8 [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)<br><sub>3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog di…</sub> | 55,277 | +3,392 | Python | [shaunapencealaj64687/agentic-awesome-skills](https://github.com/shaunapencealaj64687/agentic-awesome-skills) |
 | 2026-12-26 19:20 | 2026-W52 | #5 [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alt…</sub> | 14,571 | +4,169 | Rust | [shaunapencealaj64687/anarlog](https://github.com/shaunapencealaj64687/anarlog) |
